@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (contraseñas y claves)
+.env
+
+# Recibos subidos por los usuarios (se conserva la carpeta vacía)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Compilaciones del frontend
+frontend/www/
+frontend/.angular/
+
+# Otros
+*.log
+.DS_Store
